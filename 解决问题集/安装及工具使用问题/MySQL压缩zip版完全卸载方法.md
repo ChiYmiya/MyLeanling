@@ -6,7 +6,7 @@
    net stop mysql
    ```
 
-2.  删除MySQL服务
+2. 删除MySQL服务
 
    ```txt
    sc delete mysql
