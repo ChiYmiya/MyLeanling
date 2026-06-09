@@ -1,2 +1,1 @@
-![image-20240315112039625](../../ALL%20img/image-20240315112039625.png)
-
+![alt text](ALL_img/image.png)

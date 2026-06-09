@@ -15,4 +15,3 @@ require-asterisk-position="right"
 required="false"
 >
 ```
-

@@ -6,7 +6,7 @@
 npx eslint --init
 ```
 
-![image-20230917163730102](../../ALL%20img/image-20230917163730102.png)
+![alt text](ALL_img/image.png)
 
 
 
